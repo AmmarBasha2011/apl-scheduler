@@ -1,20 +1,20 @@
 {
-  "name": "scheduler",
-  "package": "scheduler",
-  "version": "1.0.0",
-  "title": "مكتبة scheduler — مكتبة scheduler للغة APL للغة APL",
-  "description": "مكتبة scheduler للغة APL. كلمات عربية للغة APL تلف حزمة scheduler.",
-  "entry": "scheduler_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "scheduler"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scheduler"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scheduler"
+ "name": "scheduler",
+ "package": "scheduler",
+ "version": "1.0.0",
+ "title": "مكتبة scheduler للغة APL",
+ "description": "مكتبة scheduler للغة APL. كلمات عربية للغة APL تلف حزمة scheduler.",
+ "entry": "scheduler_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "scheduler"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scheduler"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scheduler"
 }
