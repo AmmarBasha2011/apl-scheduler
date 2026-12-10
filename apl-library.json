@@ -3,7 +3,7 @@
  "package": "scheduler",
  "version": "1.0.0",
  "title": "مكتبة scheduler للغة APL",
- "description": "مكتبة scheduler للغة APL. كلمات عربية للغة APL تلف حزمة scheduler.",
+ "description": "جدولة مهام داخل العملية بأسماء عربية: غير المتزامن والخيوط والمناطق الزمنية.",
  "entry": "scheduler_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
